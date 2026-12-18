@@ -1,13 +1,17 @@
-<p align="center">
-  <img src="./assets/banner.png" alt="Korenkoff" width="100%" />
-</p>
+<div align="center">
+  <a href="https://github.com/Korenkoff/KOFFi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/light.svg" />
+      <img alt="korenkoff@mac" src="./assets/dark.svg" width="760" />
+    </picture>
+  </a>
 
-Building native **macOS & iOS** software with **Swift** and **SwiftUI** — currently working on **[KOFFi](https://github.com/Korenkoff/KOFFi)**, a local iOS app manager for Apple Silicon.
+  <br /><br />
 
-<p>
   <samp>
     <a href="https://github.com/Korenkoff/KOFFi">koffi</a> ·
     <a href="https://github.com/Korenkoff/KOFFi/releases/latest">releases</a> ·
     <a href="https://github.com/Korenkoff?tab=repositories">repos</a>
   </samp>
-</p>
+</div>
