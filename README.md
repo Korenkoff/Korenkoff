@@ -7,7 +7,7 @@
   <br /><br />
   macOS · Apple Silicon &nbsp;·&nbsp; Swift, SwiftUI
   <br />
-  building <a href="https://github.com/Korenkoff/KOFFi"><b>KOFFi</b></a> — local iOS app manager (<a href="https://github.com/Korenkoff/KOFFi/releases/latest">v2.26</a> · MIT)
+  building <a href="https://github.com/Korenkoff/KOFFi"><b>KOFFi</b></a> — iOS app manager for macOS
   <br /><br />
   <a href="https://github.com/Korenkoff/KOFFi">koffi</a> &nbsp;·&nbsp;
   <a href="https://github.com/Korenkoff/KOFFi/releases/latest">releases</a> &nbsp;·&nbsp;
