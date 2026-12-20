@@ -5,9 +5,9 @@
 <samp>
   <b>korenkoff@mac</b>
   <br /><br />
-  macOS · Apple Silicon &nbsp;·&nbsp; Swift, SwiftUI
+  macOS &amp; Windows &nbsp;·&nbsp; Swift, SwiftUI, C# (.NET)
   <br />
-  building <a href="https://github.com/Korenkoff/KOFFi"><b>KOFFi</b></a> — iOS app manager for macOS
+  building <a href="https://github.com/Korenkoff/KOFFi"><b>KOFFi</b></a> — iOS app manager for macOS &amp; Windows
   <br /><br />
   <a href="https://github.com/Korenkoff/KOFFi">koffi</a> &nbsp;·&nbsp;
   <a href="https://github.com/Korenkoff/KOFFi/releases/latest">releases</a> &nbsp;·&nbsp;
